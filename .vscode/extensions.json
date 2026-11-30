@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy"
+  ],
+  "unwantedRecommendations": [
+    "github.copilot",
+    "github.copilot-chat",
+    "visualstudioexptteam.vscodeintellicode",
+    "visualstudioexptteam.intellicode-api-usage-examples",
+    "anthropic.claude-code",
+    "continue.continue",
+    "saoudrizwan.claude-dev",
+    "codeium.codeium",
+    "tabnine.tabnine-vscode",
+    "google.geminicodeassist",
+    "amazonwebservices.amazon-q-vscode"
+  ]
+}
